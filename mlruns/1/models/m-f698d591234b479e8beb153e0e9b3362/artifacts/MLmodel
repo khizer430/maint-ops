@@ -1,0 +1,35 @@
+artifact_path: file:D:/AI_ML/maint-ops/mlruns/1/models/m-f698d591234b479e8beb153e0e9b3362/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.12.10
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.4.0
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-f698d591234b479e8beb153e0e9b3362
+model_size_bytes: 384912
+model_uuid: m-f698d591234b479e8beb153e0e9b3362
+prompts: null
+run_id: d1de18a477144302b8ffef1f2cf87f6d
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "temperature_c", "required": true}, {"type":
+    "double", "name": "vibration_mm_s", "required": true}, {"type": "double", "name":
+    "current_a", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-28 13:44:34.828265'

@@ -1,0 +1,15 @@
+mlflow==3.18.0
+dill==0.3.8
+numpy==2.5.0
+nvidia-ml-py==13.610.43
+opt-einsum==3.4.0
+pandas==3.0.4
+polars==1.43.2
+psutil==7.2.2
+pytest==9.1.1
+rich==15.0.0
+scikit-learn==1.9.1
+scipy==1.18.0
+skops==0.16.0
+torch==2.13.0
+tqdm==4.68.3

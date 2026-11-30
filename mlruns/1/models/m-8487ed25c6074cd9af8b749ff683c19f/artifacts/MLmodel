@@ -1,0 +1,37 @@
+artifact_path: file:D:/AI_ML/maint-ops/mlruns/1/models/m-8487ed25c6074cd9af8b749ff683c19f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-8487ed25c6074cd9af8b749ff683c19f
+model_size_bytes: 2002
+model_uuid: m-8487ed25c6074cd9af8b749ff683c19f
+prompts: null
+run_id: 482f6ff4cc0f4ee38b449c456448313f
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "temperature_c", "required": true}, {"type":
+    "double", "name": "vibration_mm_s", "required": true}, {"type": "double", "name":
+    "current_a", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-28 13:44:20.272079'
